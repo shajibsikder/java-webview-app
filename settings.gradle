@@ -1,0 +1,23 @@
+// webview app
+// Developer: Md. Shajib Sikder
+// WhatsApp: +8801732763317
+// Website: weekmotion.com
+// Company: Weekmotion tech
+pluginManagement {
+    repositories {
+        google()
+        mavenCentral()
+        gradlePluginPortal()
+        maven { url 'https://jitpack.io' }
+    }
+}
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        google()
+        mavenCentral()
+        maven { url 'https://jitpack.io' }
+    }
+}
+rootProject.name = "webview app"
+include ':app'

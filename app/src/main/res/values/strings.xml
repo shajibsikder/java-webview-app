@@ -1,0 +1,12 @@
+<resources>
+    <!--
+        webview app
+        Developer: Md. Shajib Sikder
+        WhatsApp: +8801732763317
+        Website: weekmotion.com
+        Company: Weekmotion tech
+    -->
+    <string name="app_name">webview app</string>
+    <string name="Website_Link">https://tech.weekmotion.com/</string>
+
+</resources>
