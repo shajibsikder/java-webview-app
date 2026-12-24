@@ -22,6 +22,7 @@ Instead of developing every screen separately with native Android UI components,
 The project includes a structured Java codebase with separate components for WebView navigation, Chrome client handling, downloads, network monitoring, and application controls.
 
 **Project Highlights:**
+
 - Native Android application development using Java.
 - Android WebView integration and customization.
 - WebView navigation and browser event handling.
@@ -64,7 +65,7 @@ The project includes a structured Java codebase with separate components for Web
 | Minimum SDK | API 21 (Android 5.0) |
 | Compile SDK | API 33 |
 | Target SDK | API 33 |
-| Package Name | `com.weekmotion.webview` |
+| Package Name | `com.weekmotion.webview_pro` |
 | AndroidX AppCompat | 1.6.1 |
 | Material Components | 1.8.0 |
 | ConstraintLayout | 2.1.4 |
@@ -87,4 +88,85 @@ Install the following tools before opening the project:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/shajibsikder/Android-webview-Code.git
+git clone https://github.com/shajibsikder/java-webview-app.git
+```
+
+### 2. Open the Project
+
+Open Android Studio, choose **Open**, and select the cloned project folder. If Android Studio asks, choose **Trust Project**.
+
+### 3. Sync the Project
+
+Wait for Gradle sync to finish. The first sync needs an internet connection to download the dependencies. If Android Studio offers to upgrade the Android Gradle Plugin, finish the first sync and build before accepting any upgrade.
+
+### 4. Build the Project
+
+From the **Build** menu, choose **Make Project**. Fix any error shown in the Build window before running the app.
+
+### 5. Run the App
+
+Connect an Android phone with USB debugging enabled, or start an emulator. Then press the green **Run** button in Android Studio. The app opens `https://tech.weekmotion.com/` by default.
+
+## Customization
+
+### Change the Website URL
+
+In Android Studio, use **Edit > Find > Find in Files** and search for:
+
+```text
+https://tech.weekmotion.com/
+```
+
+Replace that address with your own website address, then sync and run the project again.
+
+### Change the App Name and Icon
+
+- App name: edit the `app_name` value in `app/src/main/res/values/strings.xml`.
+- App icon: replace the launcher icon resources under `app/src/main/res/mipmap-*`, or use **File > New > Image Asset** in Android Studio.
+
+### Change the Package Name
+
+The current package name is `com.weekmotion.webview_pro`. To use your own package name, update `namespace` and `applicationId` in `app/build.gradle`, then rename the Java package folders to match. Use Android Studio's refactor tools so every reference is updated together.
+
+## Project Structure
+
+```text
+java-webview-app/
+├── app/
+│   ├── src/
+│   │   ├── main/
+│   │   │   ├── java/com/weekmotion/webview_pro/   # Java source code
+│   │   │   ├── res/                               # Layouts, themes, icons, strings
+│   │   │   └── AndroidManifest.xml                # App manifest and permissions
+│   │   ├── test/                                  # Unit tests
+│   │   └── androidTest/                           # Instrumented tests
+│   ├── build.gradle                               # App-level Gradle configuration
+│   └── proguard-rules.pro                         # Release build rules
+├── gradle/wrapper/                                # Gradle wrapper
+├── build.gradle                                   # Project-level Gradle configuration
+├── settings.gradle                                # Project settings
+├── gradle.properties                              # Gradle properties
+├── gradlew                                        # Gradle wrapper script (Linux/macOS)
+├── gradlew.bat                                    # Gradle wrapper script (Windows)
+└── README.md                                      # Project documentation
+```
+
+## Permissions
+
+The app declares the permissions it needs in `AndroidManifest.xml`, including internet access and network-state access for loading web content and detecting connectivity. File upload and camera features ask for the related runtime permissions when they are used.
+
+## Notes
+
+- This project targets API 33. Before publishing to Google Play, update the compile and target SDK to the version Google Play currently requires and test the app again.
+- Review the WebView settings, external-link handling, and file-upload flow for your own website before releasing the app to users.
+
+## Developer
+
+- **Developer:** Md. Shajib Sikder
+- **Company:** Weekmotion tech
+- **Website:** [weekmotion.com](https://weekmotion.com)
+- **WhatsApp:** +8801732763317
+
+## Keywords
+
+Android WebView, Java Android app, Android Studio project, WebView source code, website to Android app, splash screen, pull to refresh, fullscreen video, file upload, file download, offline support.
