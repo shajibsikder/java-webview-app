@@ -29,4 +29,4 @@ When reporting a bug, please include:
 ## Maintainer
 
 Md. Shajib Sikder — Weekmotion tech
-Website: https://weekmotion.com/
+Website: https://tech.weekmotion.com/
