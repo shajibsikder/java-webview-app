@@ -2,7 +2,7 @@
 
 ## Reporting a vulnerability
 
-If you find a security problem in this project, please do not open a public issue with exploit details. Contact the maintainer privately through https://weekmotion.com/ and include:
+If you find a security problem in this project, please do not open a public issue with exploit details. Contact the maintainer privately through https://tech.weekmotion.com/ and include:
 
 - A clear description of the problem
 - Steps to reproduce it
